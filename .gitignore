@@ -105,3 +105,11 @@ docker/data/
 *.tfstate
 *.tfstate.*
 .terraform/
+
+# Local agent and planning notes (kept out of the repository)
+/CLAUDE.md
+/todo.md
+/design-system.md
+/dev-setup-checklist.md
+/first-session-prompt.md
+/project-spec.md
